@@ -1,0 +1,12 @@
+* text=auto
+
+*.unity text
+*.prefab text
+*.mat text
+*.anim text
+*.meta text
+*.asset text
+*.controller text
+*.playable text
+*.overrideController text
+
